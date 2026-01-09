@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+.vite/
+
+# TypeScript build info
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# Test coverage and caches
+coverage/
+.vitest/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Editor/OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+
+# Tooling caches
+.eslintcache
+.cache/
+.tmp/
+.temp/
+.parcel-cache/
+.sass-cache/
+
+# Vite local server cache (sometimes created)
+.vite-cache/
+
+.junie/
